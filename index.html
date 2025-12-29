@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داستان‌ساز واقعی ✨ | دارچین‌کده</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&family=Satisfy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-book-open"></i> داستان‌ساز واقعی</h1>
+            <p class="subtitle">داستانی مخصوص خودت، بر اساس هویت واقعی‌ات!</p>
+        </header>
+
+        <div class="main-card">
+            <!-- بخش اطلاعات شخصی -->
+            <div class="personal-info">
+                <h2><i class="fas fa-user-edit"></i> اطلاعات شخصی</h2>
+                
+                <div class="input-group">
+                    <i class="fas fa-signature icon"></i>
+                    <input type="text" id="nameInput" placeholder="نام کاملت رو بنویس..." autocomplete="off">
+                    <button id="clearBtn"><i class="fas fa-times"></i></button>
+                </div>
+
+                <div class="info-grid">
+                    <!-- سن -->
+                    <div class="info-section">
+                        <h3><i class="fas fa-birthday-cake"></i> رده سنی</h3>
+                        <div class="options">
+                            <label class="option-btn" data-age="child">
+                                <i class="fas fa-child"></i> کودک (12-5)
+                            </label>
+                            <label class="option-btn" data-age="teen">
+                                <i class="fas fa-user-graduate"></i> نوجوان (19-13)
+                            </label>
+                            <label class="option-btn active" data-age="young">
+                                <i class="fas fa-user"></i> جوان (35-20)
+                            </label>
+                            <label class="option-btn" data-age="middle">
+                                <i class="fas fa-user-tie"></i> میانسال (60-36)
+                            </label>
+                            <label class="option-btn" data-age="senior">
+                                <i class="fas fa-user-friends"></i> سالمند (60+)
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- جنسیت -->
+                    <div class="info-section">
+                        <h3><i class="fas fa-venus-mars"></i> جنسیت</h3>
+                        <div class="options">
+                            <label class="option-btn" data-gender="male">
+                                <i class="fas fa-mars"></i> مرد
+                            </label>
+                            <label class="option-btn active" data-gender="female">
+                                <i class="fas fa-venus"></i> زن
+                            </label>
+                            <label class="option-btn" data-gender="none">
+                                <i class="fas fa-genderless"></i> ترجیح نمی‌دهم
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- ماه تولد -->
+                    <div class="info-section">
+                        <h3><i class="fas fa-calendar-star"></i> ماه تولد</h3>
+                        <select id="birthMonth" class="month-selector">
+                            <option value="">-- ماه تولدت رو انتخاب کن --</option>
+                            <option value="farvardin">فروردین (مارس/آوریل)</option>
+                            <option value="ordibehesht">اردیبهشت (آوریل/می)</option>
+                            <option value="khordad">خرداد (می/ژوئن)</option>
+                            <option value="tir">تیر (ژوئن/جولای)</option>
+                            <option value="mordad">مرداد (جولای/آگوست)</option>
+                            <option value="shahrivar">شهریور (آگوست/سپتامبر)</option>
+                            <option value="mehr">مهر (سپتامبر/اکتبر)</option>
+                            <option value="aban">آبان (اکتبر/نوامبر)</option>
+                            <option value="azar">آذر (نوامبر/دسامبر)</option>
+                            <option value="dey">دی (دسامبر/ژانویه)</option>
+                            <option value="bahman">بهمن (ژانویه/فوریه)</option>
+                            <option value="esfand">اسفند (فوریه/مارس)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- بخش فال ماه تولد -->
+            <div class="horoscope-section hidden" id="horoscopeSection">
+                <h2><i class="fas fa-star-and-crescent"></i> فال ماه تولد</h2>
+                <div class="horoscope-card" id="horoscopeCard">
+                    <!-- اطلاعات فال اینجا لود می‌شه -->
+                </div>
+            </div>
+
+            <!-- بخش انتخاب پایان -->
+            <div class="ending-section">
+                <h2><i class="fas fa-flag-checkered"></i> انتخاب پایان داستان</h2>
+                <p class="section-desc">چه نوع پایانی دوست داری؟ (غیرمنتظره و خاص!)</p>
+                
+                <div class="endings-grid">
+                    <label class="ending-option" data-ending="philosophical">
+                        <i class="fas fa-brain"></i>
+                        <span>فلسفی</span>
+                        <small>پیام عمیق زندگی</small>
+                    </label>
+                    
+                    <label class="ending-option" data-ending="mystery">
+                        <i class="fas fa-question-circle"></i>
+                        <span>معماگونه</span>
+                        <small>سوال بی‌جواب</small>
+                    </label>
+                    
+                    <label class="ending-option" data-ending="bitter">
+                        <i class="fas fa-theater-masks"></i>
+                        <span>طنز تلخ</span>
+                        <small>تراژدی‌کمدی</small>
+                    </label>
+                    
+                    <label class="ending-option" data-ending="circle">
+                        <i class="fas fa-redo"></i>
+                        <span>بازگشت</span>
+                        <small>دور کامل</small>
+                    </label>
+                    
+                    <label class="ending-option" data-ending="realistic">
+                        <i class="fas fa-user-check"></i>
+                        <span>واقع‌گرا</span>
+                        <small>برخلاف انتظار</small>
+                    </label>
+                    
+                    <label class="ending-option active" data-ending="poetic">
+                        <i class="fas fa-pen-fancy"></i>
+                        <span>شاعرانه</span>
+                        <small>با بیت شعر</small>
+                    </label>
+                </div>
+            </div>
+
+            <!-- دکمه تولید -->
+            <button id="generateBtn" class="generate-btn">
+                <i class="fas fa-magic"></i> داستان من رو بساز!
+            </button>
+
+            <!-- بخش نتایج -->
+            <div class="result-section hidden" id="resultSection">
+                <div class="result-header">
+                    <h3><i class="fas fa-scroll"></i> داستان اختصاصی شما</h3>
+                    <div class="result-actions">
+                        <button id="copyBtn" class="icon-btn"><i class="far fa-copy"></i> کپی</button>
+                        <button id="shareBtn" class="icon-btn"><i class="fas fa-share-alt"></i> اشتراک</button>
+                    </div>
+                </div>
+                
+                <div class="result-card">
+                    <div class="user-badges">
+                        <div class="user-badge" id="ageBadge">
+                            <i class="fas fa-birthday-cake"></i> <span id="ageText">جوان</span>
+                        </div>
+                        <div class="user-badge" id="genderBadge">
+                            <i class="fas fa-venus"></i> <span id="genderText">زن</span>
+                        </div>
+                        <div class="user-badge" id="monthBadge">
+                            <i class="fas fa-star"></i> <span id="monthText">آبان</span>
+                        </div>
+                        <div class="user-badge" id="endingBadge">
+                            <i class="fas fa-flag"></i> <span id="endingText">شاعرانه</span>
+                        </div>
+                    </div>
+                    
+                    <div class="result-content" id="resultText">
+                        <!-- داستان اینجا نمایش داده می‌شه -->
+                    </div>
+                    
+                    <div class="story-footer">
+                        <button id="newStoryBtn" class="new-btn">
+                            <i class="fas fa-plus-circle"></i> داستان جدید
+                        </button>
+                        <button id="saveStoryBtn" class="save-btn">
+                            <i class="far fa-bookmark"></i> ذخیره
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- لودینگ -->
+            <div class="loading hidden" id="loading">
+                <div class="spinner"></div>
+                <p>در حال خلق داستان منحصربه‌فرد...</p>
+                <p class="loading-hint">(ترکیب سن، جنسیت، ماه تولد و پایان انتخابی)</p>
+            </div>
+        </div>
+
+        <div class="hint">
+            <i class="fas fa-lightbulb"></i> هر داستان بر اساس تمام اطلاعاتی که وارد می‌کنی، شخصی‌سازی می‌شود!
+        </div>
+    </div>
+
+    <footer>
+        <p>ساخته شده با <i class="fas fa-heart heart"></i> | ترکیب هویت واقعی و خلاقیت</p>
+        <p class="copyright">© دارچین‌کده - هر داستان یک تجربه منحصربه‌فرد</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
